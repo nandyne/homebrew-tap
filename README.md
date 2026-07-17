@@ -13,10 +13,14 @@ Installs [GoLinks](https://github.com/nandyne/golinks) — a self-hosted `go/` l
 - Auto-detects Apple Silicon vs Intel
 - Handles quarantine removal automatically
 
-## Updating
-
-After a new release, update `Casks/golinks.rb` with the new version and SHA256 hashes:
+## Upgrade
 
 ```bash
-make update-cask RELEASE_VERSION=v2.1.0
+brew upgrade --cask golinks
+```
+
+## Uninstall
+
+```bash
+brew uninstall --cask golinks
 ```
