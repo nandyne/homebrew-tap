@@ -4,12 +4,12 @@ cask "golinks" do
 
   on_macos do
     on_intel do
-      sha256 "04d532fb85fcbaf1c5c289b17359ce6ca4f872bfaf422c1e5af4b92f1ebfcd77"
+      sha256 "08ed998732b5b7b2db21d33d0e926572fa79959d42a4bdda7f8681fa6579db14"
       url "https://github.com/nandyne/golinks/releases/download/v#{version}/golinks-darwin-amd64"
       binary "golinks-darwin-amd64", target: "golinks"
     end
     on_arm do
-      sha256 "313bb741a62bde2e8137ddd03516795ef76493adb958124bdd996438dc800b61"
+      sha256 "0711a81f0f85156efa1d43839aa88df13d7c4c3c8159af34b895285acd85c80f"
       url "https://github.com/nandyne/golinks/releases/download/v#{version}/golinks-darwin-arm64"
       binary "golinks-darwin-arm64", target: "golinks"
     end
@@ -17,12 +17,12 @@ cask "golinks" do
 
   on_linux do
     on_intel do
-      sha256 "6d21d8c9454734e41fbbb6bd6e79d5ae780475a8dc75e287dea28edac47bf779"
+      sha256 "11202c20798ebdefaefc2a576759b926c2ff11b314fd20f4d3505fa6951f9e83"
       url "https://github.com/nandyne/golinks/releases/download/v#{version}/golinks-linux-amd64"
       binary "golinks-linux-amd64", target: "golinks"
     end
     on_arm do
-      sha256 "50602e74bf5745035f82138cf5e9ccfbc65c0b1b94c6deac98bdde583d021def"
+      sha256 "f292f9f52321fe222861c3a0b2194efd22e012d5c6ac7aaa979155320647bc59"
       url "https://github.com/nandyne/golinks/releases/download/v#{version}/golinks-linux-arm64"
       binary "golinks-linux-arm64", target: "golinks"
     end
